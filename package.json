@@ -11,7 +11,7 @@
   "dependencies": {
     "imap": "^0.8.19",
     "imap-simple": "^4.3.0",
-    "mathjs": "^13.0.0",
+    "mathjs": "^15.2.0",
     "opn": "^5.5.0",
     "readline-sync": "^1.4.9"
   }
