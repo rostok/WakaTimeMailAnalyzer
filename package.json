@@ -9,9 +9,9 @@
   "author": "rostok",
   "license": "MIT",
   "dependencies": {
-    "imap": "^0.8.19",
-    "imap-simple": "^4.3.0",
-    "mathjs": "^13.0.0",
+    "imap": "^0.8.17",
+    "imap-simple": "^1.6.3",
+    "mathjs": "^15.2.0",
     "opn": "^5.5.0",
     "readline-sync": "^1.4.9"
   }
